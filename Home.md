@@ -38,7 +38,7 @@ Application Discovery
 If your application TWS Workload Scheduler and you want to view these object types and their links with other objects, then you should install this extension.
 
 Use Cases of Extension:
-- Function Point Counting
+- Application Discovery
 
 <a name="aipcompatibility"></a>
 # CAST AIP versions compatibility
@@ -55,7 +55,7 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 
 | CAST AIP release       | CSS2 | Oracle | Microsoft |
 | -----------------------|:----:|:------:|:--------: |
-| All supported releases |   ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)  |    ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)   |    ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)    | 
+| All supported releases |   ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)  |    ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)   |    ![Supported](https://github.com/CAST-Extend/resourceALT/blob/master/error.png)    | 
 
 
 <a name="configuration"></a>

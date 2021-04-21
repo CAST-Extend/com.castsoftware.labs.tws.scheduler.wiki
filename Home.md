@@ -160,7 +160,7 @@ none
 <a name="limitations"></a>
 # Limitations and potential enhancements
 
-- none
+- twsjob or Calltotwsjob must be linked to JCLJob if name matches. This will be address in the next release of extension.
 
 <a name="rn"></a>
 # Release Notes

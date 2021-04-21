@@ -117,11 +117,14 @@ Once the Extension has been used in the CAST AIP analysis/snapshot process, thi
 # What results can you expect?
 
 The following objects will be displayed in CAST Enlighten.
+| Object type       | Type ID     |  
+| ----------------|:----------------|
+| twsJob          | 44000046 |
+| twsDefinitionfile          | 44000047 |
+| twsschedule          | 44000048 |
+| Callto_twsJob          | 44000010 |
 
-* twsJob
-* twsDefinitionfile
-* twsschedule
-* Callto_twsJob
+
 
 This translates to the following in CAST Enlighten: 
 
@@ -137,7 +140,6 @@ This translates to the following in CAST Enlighten: 
 | matchLink        | Callto_twsJob  | twsjob   |  if Internal Name of Callto_twsJob matches to twsjob. This is for Interapplication linking. |
 
 
-** WIP
 
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten

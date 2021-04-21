@@ -102,9 +102,9 @@ The source code for TWS schedule definition files need to be delivered with the 
 | ------------- | ----------------- |  ------------------ | -------------   |
 | TWS Source files  | *.str   | Mandatory   | 1 Application per file   |
 
-Sample source file is attached here.
+Sample source file is available here.
 
-![Source file](https://github.com/CAST-Extend/com.castsoftware.labs.tws.scheduler/blob/main/AHBSPCREQUEST.str)
+https://github.com/CAST-Extend/com.castsoftware.labs.tws.scheduler/blob/main/AHBSPCREQUEST.str
 
 Contact you application team or scheduling team for source code.
 <a name="analysis"></a>

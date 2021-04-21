@@ -27,7 +27,7 @@ The extension is published under GNU LGPL v3 open source license
 <a name="introduction"></a>
 # Introduction 
 This is an extenstion for Tvoli Workload Scheduler(TWS/OPC) using extension SDK.
-This extension is compatible in AIP Console.
+This extension is compatible in AIP Console. You will have to manually create AU for TWS Source files.
 
 Use cases:
 

@@ -147,7 +147,7 @@ This translates to the following in CAST Enlighten: 
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten
 ![All Links](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.tws.scheduler/main/Complete_App_Flow.JPG)
-
+![TWSjob_to_JCLJob](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.tws.scheduler/main/TWSJob_to_JCLjob.JPG)
 <a name="rules"></a>
 ## List of quality rules
 none
@@ -161,10 +161,13 @@ none
 <a name="limitations"></a>
 # Limitations and potential enhancements
 
-- twsjob or Calltotwsjob must be linked to JCLJob if name matches. This will be address in the next release of extension.
+None
 
 <a name="rn"></a>
 # Release Notes
 
 ## Version 1.0.0 Release Notes
 * Initial version created by Cast Labs Community.
+
+## Version 1.0.1 Release Notes
+* TWS Job to JCL job linking is supported.

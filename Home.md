@@ -172,3 +172,6 @@ None
 
 ## Version 1.0.1 Release Notes
 * TWS Job to JCL job linking is supported.
+
+## Version 1.0.2 Release Notes
+* Added support to new source file format.

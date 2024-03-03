@@ -102,11 +102,14 @@ The source code for TWS schedule definition files need to be delivered with the 
 
 |Source Code Type   | Required Extension |  Mandatory/Optional | Comments   |
 | ------------- | ----------------- |  ------------------ | -------------   |
-| TWS Source files  | *.str   | Mandatory   | 1 Application per file   |
+| TWS Source files  | *.str1   | Mandatory   | 1 Application per file   |
 
 Sample source file is available here.
 
-https://github.com/CAST-Extend/com.castsoftware.labs.tws.scheduler/blob/main/AHBSPCREQUEST.str
+https://github.com/CAST-Extend/com.castsoftware.labs.tws.scheduler/blob/main/EXPL7.JCLTWS04.EQQADPRT.str.7z
+
+Sample jcl to create TWS Scheduler definition file in the format is in
+https://github.com/CAST-Extend/com.castsoftware.labs.tws.scheduler/blob/main/EQQADPRT1.txt
 
 Contact you application team or scheduling team for source code.
 <a name="analysis"></a>

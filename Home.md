@@ -180,3 +180,5 @@ None
 * Added support to new source file format.
 ## Version 1.0.3 Release Notes
 * fixed issue in metamodel
+## Version 1.0.4 Release Notes
+* setting Missing jCL Job as Transaction end point

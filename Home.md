@@ -128,10 +128,10 @@ Once the Extension has been used in the CAST AIP analysis/snapshot process, thi
 The following objects will be displayed in CAST Enlighten.
 | Object type       | Type ID     |  
 | ----------------|:----------------|
-| twsJob          | 44000046 |
 | twsDefinitionfile          | 44000047 |
 | twsschedule          | 44000048 |
-| Callto_twsJob          | 44000010 |
+| twsopno          | 44000010 |
+| Missing JCL Job| 4400012|
 
 This translates to the following in CAST Enlighten: 
 
@@ -141,17 +141,16 @@ This translates to the following in CAST Enlighten: 
 ## List of links between custom objects
 | link type       | Caller type     | Callee type     | Comment                                                         | 
 | ----------------|:----------------|:----------------|:----------------------------------------------------------------|
-| callLink        | twsjob  | twsjob   |  Predecessor to job|
-| callLink        | Callto_twsJob  | twsjob   |  Predecessor Callto_twsJob to twsjob |
-| matchLink        | Callto_twsJob  | twsjob   |  if Internal Name of Callto_twsJob matches to twsjob  |
-| matchLink        | Callto_twsJob  | twsjob   |  if Internal Name of Callto_twsJob matches to twsjob. This is for Interapplication linking. |
+| callLink        | twsopno          | twsopno          |  Successor to job|
+| callLink        | twsopno          | JCL Job|   |
+| callLink        | twsopno          | Missing JCL Job|   |
+| callLink        | twsopno          | JCL included file| JCL Included file can be TWS scripts which mainframe analyzer creates JCL included object for it   |
 
 
 
 <a name="graphical"></a>
 ## Sample graphical view in Enlighten
-![All Links](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.tws.scheduler/main/Complete_App_Flow.JPG)
-![TWSjob_to_JCLJob](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.tws.scheduler/main/TWSJob_to_JCLjob.JPG)
+![All Links](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.labs.tws.scheduler/main/Screenshot%202024-03-20%20120624.jpg)
 <a name="rules"></a>
 ## List of quality rules
 none

@@ -33,6 +33,7 @@ Use cases:
 
 Imaging
 Application Discovery
+Function Point
 
 <a name="situation"></a>
 # In what situation should you install this extension?
@@ -40,6 +41,7 @@ If your application TWS Workload Scheduler and you want to view these object typ
 
 Use Cases of Extension:
 - Application Discovery
+- Function Point
 
 <a name="aipcompatibility"></a>
 # CAST AIP versions compatibility

@@ -182,3 +182,5 @@ None
 * fixed issue in metamodel
 ## Version 1.0.4 Release Notes
 * setting Missing jCL Job as Transaction end point
+## Version 1.0.5 Release Notes
+* Link is created from TWS Operation object and JCL Included object

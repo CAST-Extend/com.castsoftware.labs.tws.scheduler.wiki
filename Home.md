@@ -185,5 +185,9 @@ None
 * setting Missing jCL Job as Transaction end point
 ## Version 1.0.5 Release Notes
 * Link is created from TWS Operation object and JCL Included object
+
 ## Version 1.0.6 Release Notes
 * Added new property on TWS Application and TWS OPS no OBJECTS. New property added is "Functional Grouping Of TWS Application".
+
+## Version 1.0.7 Release Notes
+* added discoverer 

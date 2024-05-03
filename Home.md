@@ -191,3 +191,6 @@ None
 
 ## Version 1.0.7 Release Notes
 * added discoverer 
+
+## Version 1.0.8 Release Notes
+* fixed link issue  

@@ -194,3 +194,6 @@ None
 
 ## Version 1.0.8 Release Notes
 * fixed link issue  
+
+## Version 1.0.9 Release Notes
+* Changes were made to ensure compatibility with Linux.  
